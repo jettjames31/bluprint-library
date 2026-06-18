@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jettjames31.github.io/bluprint-library/sitemap.xml

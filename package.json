@@ -1,0 +1,8 @@
+{
+  "name": "bluprint-library",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generate.mjs"
+  }
+}
